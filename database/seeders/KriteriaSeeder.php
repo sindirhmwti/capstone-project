@@ -15,8 +15,7 @@ class KriteriaSeeder extends Seeder
     public function run(): void
     {
         $daftar = [
-            ['Nyaman dengan anjing', 'lingkungan', 'Tidak memiliki fobia atau alergi terhadap anjing.'],
-            ['Nyaman dengan kucing', 'lingkungan', 'Tidak memiliki fobia atau alergi terhadap kucing.'],
+            ['Ramah hewan peliharaan', 'lingkungan', 'Tidak memiliki fobia atau alergi terhadap hewan peliharaan seperti anjing dan kucing.'],
             ['Tidak mudah mabuk darat', 'kondisi_fisik', 'Sanggup ikut bepergian dengan mobil tanpa mabuk perjalanan.'],
             ['Tahan ruangan ber-AC', 'kondisi_fisik', 'Sanggup bekerja di ruangan ber-AC dingin dalam waktu lama.'],
             ['Tidak memiliki alergi debu', 'kondisi_fisik', 'Tidak memiliki alergi debu sehingga nyaman membersihkan rumah.'],

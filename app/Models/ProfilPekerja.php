@@ -86,7 +86,9 @@ class ProfilPekerja extends Model
     public function kriteria(): BelongsToMany
     {
         return $this->belongsToMany(Kriteria::class, 'kriteria_pekerja', 'id_pekerja', 'id_kriteria')
-            ->withPivot('nilai_kriteria');
+            ->withPivot('nilai_kriteria')
+            // Urutan tetap (sesuai id kriteria) agar tampilan sama di MySQL lokal dan PostgreSQL Vercel
+            ->orderBy('kriteria.id_kriteria');
     }
 
     public function favorit(): HasMany
