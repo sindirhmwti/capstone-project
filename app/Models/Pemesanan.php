@@ -87,7 +87,9 @@ class Pemesanan extends Model
     public function kriteria(): BelongsToMany
     {
         return $this->belongsToMany(Kriteria::class, 'kriteria_pemesanan', 'id_pemesanan', 'id_kriteria')
-            ->withPivot('nilai_yang_diminta');
+            ->withPivot('nilai_yang_diminta')
+            // Urutan tetap (sesuai id kriteria) agar tampilan sama di MySQL lokal dan PostgreSQL Vercel
+            ->orderBy('kriteria.id_kriteria');
     }
 
     public function riwayatStatus(): HasMany

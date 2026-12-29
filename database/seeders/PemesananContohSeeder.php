@@ -24,8 +24,8 @@ class PemesananContohSeeder extends Seeder
             // [klien, email pekerja, hari lalu, alur status, kriteria diminta, catatan]
             [$klien, 'siti@test.com', 60, ['disetujui', 'selesai'], ['Bisa memasak', 'Bersedia menginap'], 'Butuh ART untuk rumah 2 lantai, ada 1 anak sekolah.'],
             [$klien2, 'nurul@test.com', 35, ['diproses', 'disetujui', 'selesai'], ['Berpengalaman merawat lansia'], 'Merawat ibu saya pasca stroke.'],
-            [$klien2, 'dewi@test.com', 12, ['disetujui'], ['Berpengalaman merawat bayi/anak', 'Nyaman dengan anjing'], 'Ada anjing peliharaan di rumah.'],
-            [$klien, 'art@test.com', 2, [], ['Nyaman dengan kucing', 'Bisa memasak', 'Bisa mengendarai motor'], 'Saya membutuhkan ART yang bisa membantu mengurus rumah 3 lantai, ada hewan peliharaan kucing.'],
+            [$klien2, 'dewi@test.com', 12, ['disetujui'], ['Berpengalaman merawat bayi/anak', 'Ramah hewan peliharaan'], 'Ada anjing peliharaan di rumah.'],
+            [$klien, 'art@test.com', 2, [], ['Ramah hewan peliharaan', 'Bisa memasak', 'Bisa mengendarai motor'], 'Saya membutuhkan ART yang bisa membantu mengurus rumah 3 lantai, ada hewan peliharaan kucing.'],
         ];
 
         foreach ($daftar as [$pemesan, $emailPekerja, $hariLalu, $alur, $kriteriaDiminta, $catatan]) {

@@ -12,7 +12,7 @@
     @csrf
     @method('PUT')
 
-    <x-alert type="info" title="Jawab dengan jujur">Contoh: jika Anda memiliki fobia atau alergi kucing, pilih <strong>Tidak</strong> pada "Nyaman dengan kucing". Jawaban yang jujur membantu mengurangi ketidakcocokan.</x-alert>
+    <x-alert type="info" title="Jawab dengan jujur">Contoh: jika Anda memiliki fobia atau alergi terhadap anjing atau kucing, pilih <strong>Tidak</strong> pada "Ramah hewan peliharaan". Jawaban yang jujur membantu mengurangi ketidakcocokan.</x-alert>
 
     <div class="grid gap-6 2xl:grid-cols-2">
     @foreach ($kelompokKriteria as $kategori => $daftar)

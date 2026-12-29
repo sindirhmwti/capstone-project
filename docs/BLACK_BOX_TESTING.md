@@ -52,8 +52,8 @@ Keterangan hasil: **Berhasil** = output sesuai yang diharapkan.
 |----|----------|-------|------------------------|-------|
 | PKJ-01 | Edit profil valid | Tanggal lahir, jenis kelamin, domisili, pengalaman, keterampilan | Pesan "Profil berhasil diperbarui" | Berhasil |
 | PKJ-02 | Usia di bawah 18 tahun / kolom wajib kosong | Tanggal lahir 2015, keterampilan kosong | Pesan "Usia pekerja minimal 18 tahun" & "keterampilan wajib diisi" | Berhasil |
-| PKJ-03 | Kriteria khusus diisi sebagian | 2 dari 12 kriteria | Pesan "Semua kriteria wajib dijawab (masih ada 10…)" | Berhasil |
-| PKJ-04 | Kriteria khusus diisi lengkap | 12 kriteria ya/tidak | Tersimpan di tabel `kriteria_pekerja` | Berhasil |
+| PKJ-03 | Kriteria khusus diisi sebagian | 2 dari 11 kriteria | Pesan "Semua kriteria wajib dijawab (masih ada 9…)" | Berhasil |
+| PKJ-04 | Kriteria khusus diisi lengkap | 11 kriteria ya/tidak | Tersimpan di tabel `kriteria_pekerja` | Berhasil |
 | PKJ-05 | Unggah format tidak sesuai | Berkas `.txt` | Pesan "Format dokumen harus PDF, JPG, atau PNG." | Berhasil |
 | PKJ-06 | Unggah berkas > 2 MB | PDF 3 MB | Pesan "…Pastikan ukuran berkas maksimal 2 MB." | Berhasil |
 | PKJ-07 | Unggah KTP & sertifikat valid | PDF / PNG ≤ 2 MB | Pesan berhasil, status dokumen *Menunggu Pemeriksaan* | Berhasil |
@@ -80,9 +80,9 @@ Keterangan hasil: **Berhasil** = output sesuai yang diharapkan.
 |----|----------|-------|------------------------|-------|
 | KAT-01 | Melihat katalog | Menu Katalog Pekerja | Hanya pekerja *Terverifikasi* & akun *Aktif* yang tampil | Berhasil |
 | KAT-02 | Filter kategori | Kategori = ART | Hanya pekerja ART | Berhasil |
-| KAT-03 | Filter "nyaman dengan anjing" + "tidak mudah mabuk darat" | Centang 2 kriteria, wajib semua | Hanya pekerja yang bernilai *ya* pada kedua kriteria (Budi, Dewi, Dimas, Wati pada data uji) | Berhasil |
+| KAT-03 | Filter "ramah hewan peliharaan" + "tidak mudah mabuk darat" | Centang 2 kriteria, wajib semua | Hanya pekerja yang bernilai *ya* pada kedua kriteria (Budi, Dewi pada data uji) | Berhasil |
 | KAT-04 | Hasil tidak ditemukan | Kata kunci `zzz` | Pesan "Pekerja yang sesuai tidak ditemukan." | Berhasil |
-| KAT-05 | Skor kecocokan | Kriteria: nyaman kucing, bisa memasak, bisa motor | Budi Santoso 65,5% = 3/(√3·√7); Siti Rahayu 43,6% = 2/(√3·√7) | Berhasil |
+| KAT-05 | Skor kecocokan | Kriteria: ramah hewan peliharaan, bisa memasak, bisa motor | Budi Santoso 70,7% = 3/(√3·√6); Siti Rahayu 23,6% = 1/(√3·√6) | Berhasil |
 | KAT-06 | Mode peringkat (tanpa "wajib semua") | Kriteria sama dengan KAT-05 | Semua pekerja tampil, diurutkan dari skor tertinggi | Berhasil |
 | KAT-07 | Detail profil pekerja | Klik "Lihat Profil" | Data profil, keterampilan, kriteria (kriteria yang dicari disorot), skor | Berhasil |
 | KAT-08 | Detail pekerja yang tidak tersedia | Buka profil pekerja *Ditolak* | Kembali ke katalog dengan pesan "Data profil pekerja tidak tersedia." | Berhasil |
